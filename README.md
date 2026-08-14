@@ -1,18 +1,22 @@
 <div align="center">
-# 🚀 Bubble Pop Gamedistribution 1 Unblocked
-### *High-Performance Interactive Web Experience & Canvas Engine*
 
-<p align="center">
-  [![Architect](https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white)](https://hsini.dev)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hsini.dev)
-  [![Language](https://img.shields.io/badge/Language-JavaScript-f59e0b?style=for-the-badge)](https://github.com/hsinidev)
-  [![Framework](https://img.shields.io/badge/Framework-WebGL%20/%20HTML5%20Canvas-6366f1?style=for-the-badge)](https://github.com/hsinidev)
-  [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=180&section=header&text=Bubble%20Pop%20Gamedistribut&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38" width="100%" style="max-width: 100%; border-radius: 12px; margin-bottom: 20px;" alt="Bubble Pop Gamedistribution 1 Unblocked Header Banner" />
+
+  <h1>🚀 Bubble Pop Gamedistribution 1 Unblocked</h1>
+  <p><em>High-Performance Interactive Web Experience & Canvas Engine</em></p>
+
+  <p align="center">
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white" alt="Architect: Hsini Mohamed" /></a>
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio: hsini.dev" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Language-JavaScript-f59e0b?style=for-the-badge" alt="Language: JavaScript" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Framework-WebGL%20/%20HTML5%20Canvas-6366f1?style=for-the-badge" alt="Framework: WebGL / HTML5 Canvas" /></a>
+    <a href="https://github.com/hsinidev/bubble-pop-gamedistribution-1-unblocked"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License: MIT" /></a>
+  </p>
 
 </div>
 
 ---
+
 ## 🌟 Executive Overview
 
 **Bubble Pop Gamedistribution 1 Unblocked** delivers a fast, responsive, and cross-platform browser experience built with **JavaScript** and hardware-accelerated canvas rendering.
@@ -25,6 +29,7 @@
 - **Local Storage State**: Automatic session persistence and state restoration.
 
 ---
+
 ## 🏗️ Architecture & Technology Stack
 
 - **Primary Language**: `JavaScript`
@@ -32,148 +37,6 @@
 - **Design Pattern**: Modular Clean Architecture / Domain-Driven Design
 - **License**: MIT Open Source Attribution
 
-## 📖 Deep-Dive Technical Documentation
-
-# Bubble Pop Gamedistribution (1) - Play Online for Free
-
-## Overview
-Play Bubble Pop Gamedistribution (1) online for free. Unblocked and available on all devices. Experience the best Bubble Pop Gamedistribution (1) gameplay now!
-
-### Game Details & Guide
-Introduction to Bubble Pop Game
-
-
-
-The Bubble Pop Game, also known as Pop 'n Match, is a simple yet addictive browser game that challenges players to pop bubbles by matching colors.
-
-
-Developed by Zappz, this browser game has gained popularity among gamers and casual players alike for its easy-to-play interface and smooth gameplay.
-
-
-
-How to Play
-
-
-
-In the Bubble Pop Game, you will control a player who is trying to pop as many bubbles as possible. The game is played on a 5x5 grid of squares, with different colored bubbles scattered throughout the grid.
-
-
-The goal is to click on two adjacent squares of the same color to pop them, and in return, two new bubbles will be generated below the popped ones.
-
-
-Here are some key controls and objectives:
-
-
-
-
-  
-
-Controller
-
-Action
-
-
-  
-
-
-Square Clicking
-
-
-Pops adjacent bubbles
-
-
-  
-
-
-Column Clicking
-
-
-Pops all bubbles in the column
-
-
-  
-
-
-Row Clicking
-
-
-Pops all bubbles in the row
-
-
-  
-
-
-Grid Refresh
-
-
-Refreshes the entire grid with new bubble colors and positions
-
-
-
-
-
-
-Tips and Tricks for Success
-
-
-
-To increase your chances of winning, here are some helpful tips:
-
-
-
-
-  
-Keep an eye on the bubbles in the top row; they tend to disappear first.
-
-  
-Pop as many columns as possible before moving on to rows.
-
-  
-Beware of the 'stuck' bubble, which cannot be popped and can slow you down.
-
-  
-Use your grid refresh feature strategically to clear out bubbles in one go.
-
-
-
-
-
-
-
-
-The Bubble Pop Game offers an enjoyable experience for players of all ages and skill levels. The game's simplicity makes it easy to learn, while the increasing difficulty level ensures that players will find challenges to overcome as they progress.
-
-
-Moreover, the game's colorful graphics and catchy sound effects add to its entertainment value.
-
-
-Furthermore, playing the Bubble Pop Game can be a great way to relax and unwind after a long day, making it an excellent addition to any gaming routine.
-
-
-
-Conclusion
-
-
-
-The Bubble Pop Game is an engaging and fun browser game that offers hours of entertainment. With its easy-to-play interface and increasing difficulty level, there's something for everyone to enjoy. Give it a try and discover why this game has become so popular among gamers and casual players alike!
-
-## Technical Specifications
-- **Technology**: Construct
-- **Compatible Browsers**: Chrome, Firefox, Safari, Edge
-- **Architecture**: Client-side execution (HTML5/JavaScript)
-
-## About the Project
-This game is part of a curated collection of high-performance web games maintained by **HSINI MOHAMED**. The project focuses on providing unblocked, fast-loading, and responsive gaming experiences to users worldwide.
-
-**HSINI MOHAMED**
-- **Email**: [hsini.web@gmail.com](mailto:hsini.web@gmail.com)
-- **Website**: [https://unlockedgames.io](https://unlockedgames.io)
-- **Portfolio**: [Explore more games](https://unlockedgames.io)
-
----
-© 2024 **HSINI MOHAMED**. All games are hosted and maintained for educational and entertainment purposes.
-
----
 ## 🚀 Quick Start & Installation
 
 ### 1. Clone the Repository
